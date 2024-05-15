@@ -4,7 +4,7 @@ Welcome to the LA-3-Admin-Redes wiki!
 * Felipe Mendoza
 * Camilo Ramirez
 * Giovanni Raffa
-Claro, aquí tienes un índice estructurado con los puntos que has proporcionado:
+
 
 # Índice:
  
@@ -18,10 +18,8 @@ Claro, aquí tienes un índice estructurado con los puntos que has proporcionado
    - 2.2. Configuración de nodos y enlaces
    - 2.3. Pruebas y validación
 
-3. **Respuestas a las preguntas formuladas**
-   - 3.1. Pregunta 1
-   - 3.2. Pregunta 2
-   - 3.3. Pregunta 3
+3. **Respuestas a las preguntas formuladas durante el procedimiento**
+   - 3.1.
 
 4. **Investigación Parte 2**
    - 4.1. Objetivos de la investigación
