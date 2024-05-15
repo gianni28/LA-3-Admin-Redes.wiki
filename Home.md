@@ -6,7 +6,7 @@ Welcome to the LA-3-Admin-Redes wiki!
 * Giovanni Raffa
 Claro, aquí tienes un índice estructurado con los puntos que has proporcionado:
 
-# Índice :
+# Índice:
  
 1. **Montaje de la topología en Cisco**
    - 1.1. Descripción de la topología
